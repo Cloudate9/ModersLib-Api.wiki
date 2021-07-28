@@ -2,7 +2,7 @@ This project uses Jitpack.
 
 Add JitPack repository using Maven
 
-```Maven
+```Xml
 
 	<repositories>
 		<repository>
@@ -15,7 +15,7 @@ Add JitPack repository using Maven
 
 Add ModersLib as dependency using Maven
 
-```Maven
+```Xml
 
 	<dependency>
 	    <groupId>com.github.awesomemoder316</groupId>
@@ -28,7 +28,7 @@ Add ModersLib as dependency using Maven
 
 Relocate using Maven Shade
 
-```Maven
+```Xml
 
 <build>
   <plugins>
