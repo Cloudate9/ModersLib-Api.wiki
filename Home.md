@@ -9,5 +9,6 @@ This api is for ModersLib([https://github.com/awesomemoder316/ModersLib/](https:
 * Anvil Gui
 * Bstats
 * Kotlin runtime
+* Spigot Api
 * Triuph Gui (previously MF-GUI)
 * An update checker using Github/Spigot (Curseforge compatible).
