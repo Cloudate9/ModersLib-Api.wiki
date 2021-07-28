@@ -67,10 +67,10 @@ Add JitPack repository using Gradle Groovy
 
 ```Gradle
 
-	repositories {
-		...
-		maven { url 'https://jitpack.io' }
-	}
+repositories {
+	...
+	maven { url 'https://jitpack.io' }
+}
 
 ```
 
@@ -78,9 +78,9 @@ Add ModersLib as dependency using Gradle Groovy
 
 ```Gradle
 
-	dependencies {
-	        compileOnly 'com.github.awesomemoder316:moderslibapi:(Replace with version found in releases)'
-	}
+dependencies {
+        compileOnly 'com.github.awesomemoder316:moderslibapi:(Replace with version found in releases)'
+}
 
 ```
 
@@ -106,10 +106,10 @@ Add JitPack repository using Gradle Kotlin
 
 ```Gradle
 
-	repositories {
-		...
-		maven { url = uri("https://jitpack.io") }
-	}
+repositories {
+	...
+	maven { url = uri("https://jitpack.io") }
+}
 
 ```
 
@@ -117,9 +117,9 @@ Add ModersLib as dependency using Gradle Kotlin
 
 ```Gradle
 
-	dependencies {
-	        compileOnly("com.github.awesomemoder316:moderslibapi:(Replace with version found in releases)")
-	}
+dependencies {
+	compileOnly("com.github.awesomemoder316:moderslibapi:(Replace with version found in releases)")
+}
 
 ```
 
