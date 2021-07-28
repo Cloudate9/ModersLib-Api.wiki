@@ -44,7 +44,7 @@ Relocate using Maven Shade
             <pattern>net.kyori</pattern>
             <pattern>net.wesjd</pattern>
             <pattern>org.bstats</pattern>
-            <!-- Do *NOT* replace this with your package! -->
+            <!-- Do NOT replace this with your package! -->
             <shadedPattern>me.awesomemoder316.lib.api</shadedPattern>
           </relocation>
         </relocations>
