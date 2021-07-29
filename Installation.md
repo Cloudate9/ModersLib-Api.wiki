@@ -19,7 +19,7 @@ Add ModersLib as dependency using Maven
 
 	<dependency>
 	    <groupId>com.github.awesomemoder316</groupId>
-	    <artifactId>moderslibapi</artifactId>
+	    <artifactId>moderslib-api</artifactId>
 	    <version>(Replace with version found in releases)</version>
             <scope>provided</scope>
 	</dependency>
@@ -79,7 +79,7 @@ Add ModersLib as dependency using Gradle Groovy
 ```Gradle
 
 dependencies {
-        compileOnly 'com.github.awesomemoder316:moderslibapi:(Replace with version found in releases)'
+        compileOnly 'com.github.awesomemoder316:moderslib-api:(Replace with version found in releases)'
 }
 
 ```
@@ -118,7 +118,7 @@ Add ModersLib as dependency using Gradle Kotlin
 ```Gradle
 
 dependencies {
-	compileOnly("com.github.awesomemoder316:moderslibapi:(Replace with version found in releases)")
+	compileOnly("com.github.awesomemoder316:moderslib-api:(Replace with version found in releases)")
 }
 
 ```
