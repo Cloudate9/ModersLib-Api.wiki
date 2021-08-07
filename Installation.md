@@ -19,7 +19,7 @@ Add ModersLib as dependency using Maven
 
 	<dependency>
 	    <groupId>com.github.awesomemoder316</groupId>
-	    <artifactId>moderslib-api</artifactId>
+	    <artifactId>moderslib-Api</artifactId>
 	    <version>(Replace with version found in releases)</version>
             <scope>provided</scope>
 	</dependency>
@@ -45,7 +45,7 @@ Relocate using Maven Shade
             <pattern>net.wesjd</pattern>
             <pattern>org.bstats</pattern>
             <!-- Do NOT replace this with your package! -->
-            <shadedPattern>me.awesomemoder316.lib.api</shadedPattern>
+            <shadedPattern>io.github.awesomemoder316.lib.api</shadedPattern>
           </relocation>
         </relocations>
       </configuration>
@@ -79,7 +79,7 @@ Add ModersLib as dependency using Gradle Groovy
 ```Gradle
 
 dependencies {
-        compileOnly 'com.github.awesomemoder316:moderslib-api:(Replace with version found in releases)'
+        compileOnly 'com.github.awesomemoder316:moderslib-Api:(Replace with version found in releases)'
 }
 
 ```
@@ -93,11 +93,11 @@ plugins {
 }
 
 shadowJar {
-    relocate 'dev.triumphteam', 'me.awesomemoder316.lib.api')
-    relocate('kotlin', 'me.awesomemoder316.lib.dependencies')
-    relocate('net.kyori', 'me.awesomemoder316.lib.api')
-    relocate('net.wesjd', 'me.awesomemoder316.lib.api')
-    relocate('org.bstats', 'me.awesomemoder316.lib.api')
+    relocate 'dev.triumphteam', 'io.github.awesomemoder316.lib.api')
+    relocate('kotlin', 'io.github.awesomemoder316.lib.dependencies')
+    relocate('net.kyori', 'io.github.awesomemoder316.lib.api')
+    relocate('net.wesjd', 'io.github.awesomemoder316.lib.api')
+    relocate('org.bstats', 'io.github.awesomemoder316.lib.api')
 }
 
 ```
@@ -118,7 +118,7 @@ Add ModersLib as dependency using Gradle Kotlin
 ```Gradle
 
 dependencies {
-	compileOnly("com.github.awesomemoder316:moderslib-api:(Replace with version found in releases)")
+	compileOnly("com.github.awesomemoder316:moderslib-Api:(Replace with version found in releases)")
 }
 
 ```
@@ -136,11 +136,11 @@ artifacts.archives(tasks.shadowJar)
 tasks.shadowJar {
     archiveFileName.set(rootProject.name + "-" + rootProject.version + ".jar")
 
-    relocate("dev.triumphteam", "me.awesomemoder316.lib.api")
-    relocate("kotlin", "me.awesomemoder316.lib.dependencies")
-    relocate("net.kyori", "me.awesomemoder316.lib.api")
-    relocate("net.wesjd", "me.awesomemoder316.lib.api")
-    relocate("org.bstats", "me.awesomemoder316.lib.api")
+    relocate("dev.triumphteam", "io.github.awesomemoder316.lib.api")
+    relocate("kotlin", "io.github.awesomemoder316.lib.dependencies")
+    relocate("net.kyori", "io.github.awesomemoder316.lib.api")
+    relocate("net.wesjd", "io.github.awesomemoder316.lib.api")
+    relocate("org.bstats", "io.github.awesomemoder316.lib.api")
 }
 
 ```
